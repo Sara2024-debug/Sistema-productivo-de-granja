@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Productivo de Granja</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Sistema de Registro Productivo de Granja</h1>
+<p>Control básico de producción animal</p>
+</header>
+
+
+<nav>
+<ul>
+<li><a href="#registro">Registrar</a></li>
+<li><a href="#estadisticas">Estadísticas</a></li>
+<li><a href="#resumen">Resumen</a></li>
+<li><a href="#alertas">Alertas</a></li>
+</ul>
+</nav>
+
+
+<main>
+
+<section id="registro">
+
+<h2>Registro de Producción</h2>
+
+<article>
+
+<h3>Ingresar datos</h3>
+
+<form id="formRegistro">
+
+<label>Vacas</label>
+<input type="number" id="vacas">
+
+<label>Litros de leche por día</label>
+<input type="number" id="leche">
+
+<label>Gallinas</label>
+<input type="number" id="gallinas">
+
+<label>Huevos por día</label>
+<input type="number" id="huevos">
+
+<label>Cerdos</label>
+<input type="number" id="cerdos">
+
+<label>Lechones por mes</label>
+<input type="number" id="lechones">
+
+<button type="submit">Guardar Registro</button>
+
+</form>
+
+</article>
+
+</section>
+
+
+<section id="estadisticas">
+
+<h2>Estadísticas</h2>
+
+<article>
+
+<h3>Producción general</h3>
+
+<div class="cards">
+
+<div class="card">
+<h4>Leche diaria</h4>
+<p id="statLeche">0</p>
+</div>
+
+<div class="card">
+<h4>Huevos diarios</h4>
+<p id="statHuevos">0</p>
+</div>
+
+<div class="card">
+<h4>Lechones mensuales</h4>
+<p id="statLechones">0</p>
+</div>
+
+</div>
+
+</article>
+
+</section>
+
+
+<section id="resumen">
+
+<h2>Resumen de Producción</h2>
+
+<article>
+
+<h3>Totales</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Animal</th>
+<th>Cantidad</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Vacas</td>
+<td id="totalVacas">0</td>
+</tr>
+
+<tr>
+<td>Gallinas</td>
+<td id="totalGallinas">0</td>
+</tr>
+
+<tr>
+<td>Cerdos</td>
+<td id="totalCerdos">0</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</article>
+
+
+<article>
+
+<h3>Producción estimada</h3>
+
+<ul>
+
+<li>Leche semanal: <span id="lecheSemana">0</span></li>
+<li>Leche mensual: <span id="lecheMes">0</span></li>
+
+<li>Huevos semanales: <span id="huevosSemana">0</span></li>
+<li>Huevos mensuales: <span id="huevosMes">0</span></li>
+
+<li>Lechones por mes: <span id="lechonesMes">0</span></li>
+
+</ul>
+
+</article>
+
+</section>
+
+
+<section id="alertas">
+
+<h2>Alertas del sistema</h2>
+
+<article>
+
+<ul id="listaAlertas"></ul>
+
+</article>
+
+</section>
+
+</main>
+
+
+<footer>
+<p>Sistema de Registro Productivo - Proyecto académico</p>
+</footer>
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
