@@ -40,6 +40,10 @@ El objetivo de realizar esta actividad fue primero que todo retarme a aprender n
 
 Este proyecto aunque me ayudé con IA lo estudié demasiado
 
+Para crearlo utilicé lo que fue el editor de código, la terminal integrada, el explorador de archivos, y la barra de herramientas 
+
+Un problema que me apareció fue que cerré una llave donde no debía y eso me ocasionó errores pero lo corregí facilmente. 
+
 Autor
 
 Sara Nikol Salgado Villada

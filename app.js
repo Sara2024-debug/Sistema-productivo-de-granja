@@ -27,14 +27,19 @@ let datos = JSON.parse(localStorage.getItem("datosGranja"))
 if(!datos) return
 
 
-document.getElementById("totalVacas").textContent = datos.vacas
-document.getElementById("totalGallinas").textContent = datos.gallinas
-document.getElementById("totalCerdos").textContent = datos.cerdos
+// ciclo agregado (reemplaza las 6 líneas repetidas)
+const elementos = {
+totalVacas: datos.vacas,
+totalGallinas: datos.gallinas,
+totalCerdos: datos.cerdos,
+statLeche: datos.leche,
+statHuevos: datos.huevos,
+statLechones: datos.lechones
+}
 
-
-document.getElementById("statLeche").textContent = datos.leche
-document.getElementById("statHuevos").textContent = datos.huevos
-document.getElementById("statLechones").textContent = datos.lechones
+for(let id in elementos){
+document.getElementById(id).textContent = elementos[id]
+}
 
 
 document.getElementById("lecheSemana").textContent = datos.leche * 7
